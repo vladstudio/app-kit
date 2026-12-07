@@ -9,5 +9,6 @@ let package = Package(
     ],
     targets: [
         .target(name: "MacAppKit", path: "Sources/MacAppKit"),
+        .testTarget(name: "MacAppKitTests", dependencies: ["MacAppKit"], path: "Tests/MacAppKitTests"),
     ]
 )
